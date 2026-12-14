@@ -3696,3 +3696,9 @@ warning: in the working copy of 'publish_log.txt', LF will be replaced by CRLF t
 To https://github.com/churchgary/lbrfc-live-scores.git
    2d01cc5..05e4ff2  main -> main
 ==== 14/12/2026 20:49:48.13 ==== 
+warning: in the working copy of 'publish_log.txt', LF will be replaced by CRLF the next time Git touches it
+[main 4bec388] Auto update live scores
+ 3 files changed, 106 insertions(+), 100 deletions(-)
+To https://github.com/churchgary/lbrfc-live-scores.git
+   05e4ff2..4bec388  main -> main
+==== 14/12/2026 21:03:01.70 ==== 
